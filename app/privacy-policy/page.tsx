@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 }
 
 export default function PrivacyPolicyPage() {
-  const lastUpdated = process.env.NEXT_PUBLIC_PRIVACY_POLICY_DATE || "April 2026"
+  const lastUpdated = process.env.NEXT_PUBLIC_PRIVACY_POLICY_DATE || "December 2026"
 
   return (
     <>
@@ -34,8 +34,19 @@ export default function PrivacyPolicyPage() {
               <h2>1. Who We Are</h2>
               <p>
                 Nofonex (&ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;) is a digital production house
-                operated by <strong>Xenofon Martokarijo</strong>, based in Paramaribo, Suriname. We build digital
-                products and services for global audiences.
+                operated by <strong>Nofonex PST, registered with the KKF (Chamber of Commerce and Industry of Suriname) under file number 62527, owner Xenofon Martokarijo, Paramaribo, Suriname</strong>. We build digital products and services for global
+                audiences.
+              </p>
+              <p className="mt-2">
+                For SoFoWo, the app&apos;s own{" "}
+                <a href="https://sofowo.app/en/privacy" className="text-primary hover:underline">
+                  privacy policy
+                </a>{" "}
+                and{" "}
+                <a href="https://sofowo.app/en/terms" className="text-primary hover:underline">
+                  terms of use
+                </a>{" "}
+                apply. This page covers the website nofonex.com and our other products.
               </p>
               <p className="mt-2">
                 Contact:{" "}
@@ -46,7 +57,7 @@ export default function PrivacyPolicyPage() {
                 <span className="text-primary">nofonex.com</span>
               </p>
               <div className="mt-4 p-4 bg-blue-50 border border-blue-100 rounded-lg text-sm text-gray-700">
-                <strong>For SoFoWo and BeFoWo users:</strong> Payment data is processed independently by our
+                <strong>Payments:</strong> Payment data is processed independently by our
                 Merchant of Record (named on our{" "}
                 <Link href="/pricing#payment" className="text-primary hover:underline font-medium">
                   Pricing page

@@ -4,11 +4,11 @@ import Link from "next/link"
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "Terms of Service for Nofonex digital products and services — SoFoWo, BeFoWo, SubByAge, and Magaxines.",
+    "Terms of Service for Nofonex digital products and services.",
 }
 
 export default function TermsOfServicePage() {
-  const termsDate = process.env.NEXT_PUBLIC_TERMS_DATE ?? "April 2026"
+  const termsDate = process.env.NEXT_PUBLIC_TERMS_DATE ?? "December 2026"
   const paymentProvider =
     process.env.NEXT_PUBLIC_PAYMENT_PROVIDER_NAME ?? "our payment provider"
 
@@ -37,11 +37,23 @@ export default function TermsOfServicePage() {
               <h2>1. Parties and Scope</h2>
               <p>
                 These Terms of Service ("Terms") govern your use of the digital products and services offered
-                by Nofonex, operated by Xenofon Martokarijo, Paramaribo, Suriname ("Nofonex", "we", "us").
+                by Nofonex, operated by Nofonex PST, registered with the KKF (Chamber of Commerce and Industry of Suriname) under file number 62527, owner Xenofon Martokarijo, Paramaribo, Suriname ("Nofonex", "we", "us").
               </p>
               <p className="mt-3">
-                <strong>Products covered:</strong> SoFoWo, BeFoWo, TraByAge, SubByAge, Magaxines, and any other
-                Nofonex service linking to these Terms.
+                <strong>Products covered:</strong> SoFoWo, Magaxines, and any other digital product or service
+                offered by Nofonex. Products marked &ldquo;coming soon&rdquo; (such as BeFoWo) are not yet offered;
+                these Terms will apply to them once they are.
+              </p>
+              <p className="mt-3">
+                For SoFoWo, the app&apos;s own{" "}
+                <a href="https://sofowo.app/en/privacy" className="text-primary hover:underline">
+                  privacy policy
+                </a>{" "}
+                and{" "}
+                <a href="https://sofowo.app/en/terms" className="text-primary hover:underline">
+                  terms of use
+                </a>{" "}
+                apply. These Terms cover the website nofonex.com and our other products.
               </p>
               <blockquote className="mt-4 border-l-4 border-primary pl-4 italic text-gray-700">
                 By creating an account or placing an order, you agree to these Terms.
@@ -76,8 +88,8 @@ export default function TermsOfServicePage() {
               <p>
                 Accurate registration information is required. You are responsible for securing your
                 credentials. Notify{" "}
-                <a href="mailto:support@nofonex.com" className="text-primary hover:underline">
-                  support@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>{" "}
                 immediately of any suspected unauthorized access.
               </p>
@@ -150,44 +162,20 @@ export default function TermsOfServicePage() {
 
             {/* 7 */}
             <div className="legal-section">
-              <h2>7. Subtitling &amp; Translation Services (SubByAge)</h2>
-              <ul>
-                <li>
-                  Subtitles and translations are generated automatically by AI agents. No human
-                  translators are involved.
-                </li>
-                <li>
-                  Output files (SRT, VTT) and burned-in video are delivered digitally upon
-                  completion of processing.
-                </li>
-                <li>
-                  Delivery is typically within minutes; actual time depends on video length and
-                  server load.
-                </li>
-                <li>Ownership of output files transfers to you upon full payment.</li>
-                <li>
-                  You warrant that you have the right to have the source video processed and
-                  distributed.
-                </li>
-              </ul>
-            </div>
-
-            {/* 8 */}
-            <div className="legal-section">
-              <h2>8. Availability and Support</h2>
+              <h2>7. Availability and Support</h2>
               <p>
                 We aim for high availability but do not guarantee uninterrupted access. Where possible,
                 maintenance is scheduled with prior notice. For support, contact{" "}
-                <a href="mailto:support@nofonex.com" className="text-primary hover:underline">
-                  support@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>
                 . Response times depend on your subscription tier.
               </p>
             </div>
 
-            {/* 9 */}
+            {/* 8 */}
             <div className="legal-section">
-              <h2>9. Limitation of Liability</h2>
+              <h2>8. Limitation of Liability</h2>
               <ul>
                 <li>Nofonex is not liable for indirect, incidental, consequential, or punitive damages.</li>
                 <li>
@@ -204,40 +192,40 @@ export default function TermsOfServicePage() {
               </ul>
             </div>
 
-            {/* 10 */}
+            {/* 9 */}
             <div className="legal-section">
-              <h2>10. Governing Law and Disputes</h2>
+              <h2>9. Governing Law and Disputes</h2>
               <p>
                 These Terms are governed by the laws of Suriname. EU consumers: mandatory consumer
                 protection laws of your country of residence continue to apply.
               </p>
               <p className="mt-3">
                 Please contact{" "}
-                <a href="mailto:support@nofonex.com" className="text-primary hover:underline">
-                  support@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>{" "}
                 first for informal resolution. If unresolved, disputes will be handled by the competent
                 court in Paramaribo, Suriname, unless applicable law requires otherwise.
               </p>
             </div>
 
-            {/* 11 */}
+            {/* 10 */}
             <div className="legal-section">
-              <h2>11. Changes to These Terms</h2>
+              <h2>10. Changes to These Terms</h2>
               <p>
                 We will give 30 days&apos; notice before making material changes. Continued use of our
                 services after the effective date constitutes acceptance of the updated Terms.
               </p>
             </div>
 
-            {/* 12 */}
+            {/* 11 */}
             <div className="legal-contact">
-              <h3>12. Contact</h3>
-              <p>Nofonex — Xenofon Martokarijo · Paramaribo, Suriname</p>
+              <h3>11. Contact</h3>
+              <p>Nofonex PST, registered with the KKF (Chamber of Commerce and Industry of Suriname) under file number 62527, owner Xenofon Martokarijo, Paramaribo, Suriname</p>
               <p>
                 Email:{" "}
-                <a href="mailto:legal@nofonex.com" className="text-primary hover:underline">
-                  legal@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>
               </p>
             </div>

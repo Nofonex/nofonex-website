@@ -25,6 +25,8 @@ const nextConfig = {
       { source: "/blog/effective-content-localization-strategies", destination: "/", permanent: true },
       { source: "/blog/ai-translation-human-expertise", destination: "/", permanent: true },
       { source: "/terms", destination: "/terms-of-service", permanent: true },
+      // Old 2023 privacy page replaced by /privacy-policy (owner, 2026-12-12)
+      { source: "/privacy", destination: "/privacy-policy", permanent: true },
       // BeFoWo was previously called BeamFoWo (conventions/NAMING.md, 2026-10-12)
       { source: "/beamfowo", destination: "/befowo", permanent: true },
       { source: "/beamfowo/:path*", destination: "/befowo", permanent: true },
