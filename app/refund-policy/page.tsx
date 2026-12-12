@@ -4,11 +4,11 @@ import Link from "next/link"
 export const metadata: Metadata = {
   title: "Refund Policy",
   description:
-    "Refund policy for Nofonex digital subscriptions and services — SoFoWo, BeFoWo, SubByAge, and Magaxines.",
+    "Refund policy for Nofonex digital subscriptions and products.",
 }
 
 export default function RefundPolicyPage() {
-  const refundDate = process.env.NEXT_PUBLIC_REFUND_POLICY_DATE ?? "April 2026"
+  const refundDate = process.env.NEXT_PUBLIC_REFUND_POLICY_DATE ?? "December 2026"
 
   return (
     <>
@@ -52,7 +52,16 @@ export default function RefundPolicyPage() {
 
             {/* 2 */}
             <div className="legal-section">
-              <h2>2. Subscriptions (SoFoWo, BeFoWo, Magaxines)</h2>
+              <h2>2. Subscriptions</h2>
+
+              <h3 className="mt-2">SoFoWo</h3>
+              <p>
+                SoFoWo is free during the beta; there is nothing to refund. The refund terms for paid SoFoWo plans
+                will be published here before paid plans start. Payments for SoFoWo are made in the app and
+                processed by our Merchant of Record.
+              </p>
+
+              <h3 className="mt-6">Other subscriptions (BeFoWo, Magaxines)</h3>
 
               {/* 30-day guarantee highlight */}
               <div className="flex items-start gap-3 bg-green-50 border border-green-200 rounded-lg p-5 mb-6">
@@ -105,67 +114,7 @@ export default function RefundPolicyPage() {
 
             {/* 3 */}
             <div className="legal-section">
-              <h2>3. Subtitling &amp; Translation Services (SubByAge)</h2>
-
-              <p>
-                SubByAge is a fully automated service. Processing begins immediately upon payment.
-              </p>
-
-              <div className="overflow-x-auto mt-4 rounded-lg border border-gray-200">
-                <table className="w-full border-collapse text-sm">
-                  <thead>
-                    <tr className="bg-primary/10">
-                      <th className="border-b border-gray-300 px-4 py-3 text-left font-semibold text-gray-900 whitespace-nowrap">
-                        Situation
-                      </th>
-                      <th className="border-b border-gray-300 px-4 py-3 text-left font-semibold text-gray-900">
-                        Outcome
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td className="border-b border-gray-200 px-4 py-3 whitespace-nowrap align-top">
-                        Technical failure on our part
-                        <span className="block text-xs text-gray-500 mt-0.5">
-                          (processing failed, no output delivered)
-                        </span>
-                      </td>
-                      <td className="border-b border-gray-200 px-4 py-3 align-top">Full refund</td>
-                    </tr>
-                    <tr className="bg-gray-50">
-                      <td className="border-b border-gray-200 px-4 py-3 whitespace-nowrap align-top">
-                        Processing started or completed
-                      </td>
-                      <td className="border-b border-gray-200 px-4 py-3 align-top">No refund</td>
-                    </tr>
-                    <tr>
-                      <td className="px-4 py-3 align-top">
-                        Output quality dispute
-                        <span className="block text-xs text-gray-500 mt-0.5">
-                          (output does not match expected language or format)
-                        </span>
-                      </td>
-                      <td className="px-4 py-3 align-top">
-                        Free reprocessing or partial refund, at our discretion after review
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <p className="mt-4">
-                To report a technical failure or raise a quality dispute, email{" "}
-                <a href="mailto:support@nofonex.com" className="text-primary hover:underline">
-                  support@nofonex.com
-                </a>{" "}
-                within 7 days of your order.
-              </p>
-            </div>
-
-            {/* 4 */}
-            <div className="legal-section">
-              <h2>4. Digital Publications (Magaxines, Tov Ro&apos;eh e-books)</h2>
+              <h2>3. Digital Publications (Magaxines, Tov Ro&apos;eh e-books)</h2>
               <p>
                 <strong>EU/EEA consumers:</strong> right to withdraw within 14 days, unless you have
                 started downloading or streaming and explicitly waived this right at checkout.
@@ -176,9 +125,9 @@ export default function RefundPolicyPage() {
               </p>
             </div>
 
-            {/* 5 */}
+            {/* 4 */}
             <div className="legal-section">
-              <h2>5. How to Request a Refund</h2>
+              <h2>4. How to Request a Refund</h2>
               <ol className="list-none space-y-4 mt-4">
                 <li className="flex items-start gap-3">
                   <span className="flex-shrink-0 w-7 h-7 rounded-full bg-primary text-white text-sm font-bold flex items-center justify-center">
@@ -186,8 +135,8 @@ export default function RefundPolicyPage() {
                   </span>
                   <span>
                     Email{" "}
-                    <a href="mailto:support@nofonex.com" className="text-primary hover:underline">
-                      support@nofonex.com
+                    <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                      klantenservice@nofonex.com
                     </a>{" "}
                     with subject line:{" "}
                     <strong>&quot;Refund Request — [Product Name]&quot;</strong>
@@ -221,9 +170,9 @@ export default function RefundPolicyPage() {
               </p>
             </div>
 
-            {/* 6 */}
+            {/* 5 */}
             <div className="legal-section">
-              <h2>6. Exceptions</h2>
+              <h2>5. Exceptions</h2>
               <p>Refunds will not be issued for:</p>
               <ul>
                 <li>Accounts terminated for Terms of Service violations</li>
@@ -235,9 +184,13 @@ export default function RefundPolicyPage() {
             <div className="legal-contact">
               <h3>Contact</h3>
               <p>
+                Nofonex PST, registered with the KKF (Chamber of Commerce and Industry of Suriname) under file
+                number 62527, owner Xenofon Martokarijo, Paramaribo, Suriname.
+              </p>
+              <p>
                 Email:{" "}
-                <a href="mailto:support@nofonex.com" className="text-primary hover:underline">
-                  support@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>
               </p>
             </div>
