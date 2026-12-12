@@ -161,10 +161,10 @@ export default function PricingPage() {
               <p>
                 For billing support, contact our MoR directly or reach us at{" "}
                 <a
-                  href="mailto:support@nofonex.com"
+                  href="mailto:klantenservice@nofonex.com"
                   className="text-primary underline hover:no-underline"
                 >
-                  support@nofonex.com
+                  klantenservice@nofonex.com
                 </a>
                 .
               </p>
