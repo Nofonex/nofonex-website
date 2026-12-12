@@ -1,9 +1,12 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { BookOpen, ListMusic, Library, WifiOff, Mail, ShieldCheck, Timer } from "lucide-react"
+import { BookOpen, ListMusic, Library, WifiOff, Mail, ShieldCheck } from "lucide-react"
 
 // Facts on this page follow projects/sofowo/website-marketing.md in Nofonex/nofonex-ecosystem.
 // Do not add features, prices or user numbers that are not confirmed there.
+// Features checked against the app (CLAUDE.md and docs/claude/ in Nofonex/SoFoWo) on 2026-12-12.
+
+import { Timer } from "lucide-react"
 
 const APP_URL = "https://sofowo.app"
 const CONTACT_EMAIL = "klantenservice@nofonex.com"
