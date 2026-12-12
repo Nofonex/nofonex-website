@@ -30,6 +30,9 @@ const nextConfig = {
       // BeFoWo was previously called BeamFoWo (conventions/NAMING.md, 2026-10-12)
       { source: "/beamfowo", destination: "/befowo", permanent: true },
       { source: "/beamfowo/:path*", destination: "/befowo", permanent: true },
+      // No checkout or payment on nofonex.com; SoFoWo payments happen in the app (owner, 2026-11-11 and 2026-12-12)
+      { source: "/checkout", destination: "/", permanent: true },
+      { source: "/checkout/:path*", destination: "/", permanent: true },
       // Language Solutions removed from the site (owner, 2026-11-15)
       { source: "/language-solutions/:path*", destination: "/", permanent: true },
       { source: "/language-solutions", destination: "/", permanent: true },

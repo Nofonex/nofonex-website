@@ -1,17 +1,15 @@
 "use client"
 
 import { useEffect } from "react"
-import { useRouter, useSearchParams } from "next/navigation"
+import { useRouter } from "next/navigation"
 
 export default function GetStartedPage() {
   const router = useRouter()
-  const searchParams = useSearchParams()
-  const plan = searchParams.get("plan")
 
   useEffect(() => {
-    // Redirect to checkout with the selected plan
-    router.push(`/checkout?plan=${plan || "starter"}`)
-  }, [router, plan])
+    // No checkout on nofonex.com (owner, 2026-11-11): same target as the /get-started redirect in next.config.mjs
+    router.push("/pricing")
+  }, [router])
 
   return (
     <div className="py-16 md:py-24">
