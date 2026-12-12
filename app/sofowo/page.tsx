@@ -5,6 +5,9 @@ import { BookOpen, ListMusic, Library, WifiOff, Mail, ShieldCheck } from "lucide
 
 // Facts on this page follow projects/sofowo/website-marketing.md in Nofonex/nofonex-ecosystem.
 // Do not add features, prices or user numbers that are not confirmed there.
+// Features checked against the app (CLAUDE.md and docs/claude/ in Nofonex/SoFoWo) on 2026-12-12.
+
+import { Timer } from "lucide-react"
 
 const APP_URL = "https://sofowo.app"
 const CONTACT_EMAIL = "klantenservice@nofonex.com"
@@ -18,7 +21,7 @@ const LEGAL_LINKS = {
 
 const TITLE = "SoFoWo: songbook and setlists for worship teams"
 const DESCRIPTION =
-  "SoFoWo is a songbook and setlist tool for worship teams: ChordPro songs, transposing, setlists with medleys and line-ups, and it works offline. Free during the beta."
+  "SoFoWo is a songbook and setlist tool for worship teams: songs with chords in any key, setlists with medleys and line-ups, a metronome, and it works offline. Free during the beta."
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -42,13 +45,13 @@ export const metadata: Metadata = {
 const features = [
   {
     icon: BookOpen,
-    title: "Songbook with ChordPro",
-    body: "Keep your songs in ChordPro and transpose them to any key.",
+    title: "Songs with chords, in any key",
+    body: "Type lyrics with chords like [G] and simple section headings, no code needed. Transpose to any key. ChordPro stays available if you prefer it.",
   },
   {
     icon: ListMusic,
     title: "Setlists, medleys and line-ups",
-    body: "Plan each service: the setlist, medleys, and who plays what.",
+    body: "Plan each service: the set, medleys, who plays what, the worship leader and the music director.",
   },
   {
     icon: Library,
@@ -58,7 +61,12 @@ const features = [
   {
     icon: WifiOff,
     title: "Works offline, no app store",
-    body: "A web app you install on phone, tablet or computer. Your songs stay available without internet.",
+    body: "A web app you install on phone, tablet or computer. Songs and sets stay available without internet, and changes you make offline are sent once you are back online.",
+  },
+  {
+    icon: Timer,
+    title: "Ready to play",
+    body: "Each song keeps its tempo and time signature, and the metronome counts the bar. A team note appears when you open a song.",
   },
 ]
 
@@ -222,7 +230,7 @@ export default function SoFoWoPage() {
             <div className="text-gray-600 text-sm space-y-3">
               <h2 className="text-xl font-semibold text-primary">Privacy in short</h2>
               <p>
-                No advertising and no selling of your data. Your data is stored in the EU (Frankfurt, Germany). You
+                No advertising and no selling of your data. Your songs and team data are stored in the EU (Frankfurt, Germany). You
                 can export your data and delete your account yourself in the app.
               </p>
               <p>
