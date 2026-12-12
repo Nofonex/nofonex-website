@@ -165,8 +165,8 @@ export default function Home() {
                   </div>
                   <div>
                     <h3 className="font-semibold text-gray-800">Email Us</h3>
-                    <a href="mailto:info@nofonex.com" className="text-gray-600 hover:text-primary transition-colors">
-                      info@nofonex.com
+                    <a href="mailto:klantenservice@nofonex.com" className="text-gray-600 hover:text-primary transition-colors">
+                      klantenservice@nofonex.com
                     </a>
                   </div>
                 </div>
@@ -205,7 +205,7 @@ export default function Home() {
             <div>
               <form
                 className="bg-white p-8 rounded-lg shadow-lg border border-primary/10"
-                action="mailto:info@nofonex.com"
+                action="mailto:klantenservice@nofonex.com"
                 method="post"
                 encType="text/plain"
               >

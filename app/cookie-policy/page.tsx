@@ -162,8 +162,8 @@ export default function CookiePolicyPage() {
               <h2>6. Where Can You Get Further Information?</h2>
               <p>
                 If you have any questions about our use of cookies or other technologies, please email us at
-                <a href="mailto:info@nofonex.com" className="text-primary hover:underline">
-                  info@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>{" "}
                 or contact us at:
               </p>
@@ -174,8 +174,8 @@ export default function CookiePolicyPage() {
               <p>If you have any questions about this Cookie Policy, please contact us at:</p>
               <p>
                 Email:{" "}
-                <a href="mailto:info@nofonex.com" className="text-primary hover:underline">
-                  info@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>
               </p>
               <p>Phone: +597 8828756</p>

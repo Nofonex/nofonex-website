@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 }
 
 export default function RefundPolicyPage() {
-  const refundDate = process.env.NEXT_PUBLIC_REFUND_POLICY_DATE ?? "April 2026"
+  const refundDate = process.env.NEXT_PUBLIC_REFUND_POLICY_DATE ?? "December 12, 2026"
 
   return (
     <>
@@ -29,6 +29,7 @@ export default function RefundPolicyPage() {
         <div className="container">
           <div className="legal-container">
             <p className="legal-date">Last updated: {refundDate}</p>
+            <p className="mb-6">Nofonex is operated by Nofonex PST, registered with the Chamber of Commerce and Industry of Suriname (KKF) under file number 62527, owner Xenofon Martokarijo, Paramaribo, Suriname.</p>
 
             {/* 1 */}
             <div className="legal-section">
@@ -156,8 +157,8 @@ export default function RefundPolicyPage() {
 
               <p className="mt-4">
                 To report a technical failure or raise a quality dispute, email{" "}
-                <a href="mailto:support@nofonex.com" className="text-primary hover:underline">
-                  support@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>{" "}
                 within 7 days of your order.
               </p>
@@ -186,8 +187,8 @@ export default function RefundPolicyPage() {
                   </span>
                   <span>
                     Email{" "}
-                    <a href="mailto:support@nofonex.com" className="text-primary hover:underline">
-                      support@nofonex.com
+                    <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                      klantenservice@nofonex.com
                     </a>{" "}
                     with subject line:{" "}
                     <strong>&quot;Refund Request — [Product Name]&quot;</strong>
@@ -236,8 +237,8 @@ export default function RefundPolicyPage() {
               <h3>Contact</h3>
               <p>
                 Email:{" "}
-                <a href="mailto:support@nofonex.com" className="text-primary hover:underline">
-                  support@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>
               </p>
             </div>

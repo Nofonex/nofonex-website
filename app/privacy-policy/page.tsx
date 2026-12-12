@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 }
 
 export default function PrivacyPolicyPage() {
-  const lastUpdated = process.env.NEXT_PUBLIC_PRIVACY_POLICY_DATE || "April 2026"
+  const lastUpdated = process.env.NEXT_PUBLIC_PRIVACY_POLICY_DATE || "December 12, 2026"
 
   return (
     <>
@@ -34,7 +34,7 @@ export default function PrivacyPolicyPage() {
               <h2>1. Who We Are</h2>
               <p>
                 Nofonex (&ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;) is a digital production house
-                operated by <strong>Xenofon Martokarijo</strong>, based in Paramaribo, Suriname. We build digital
+                operated by <strong>Nofonex PST, registered with the Chamber of Commerce and Industry of Suriname (KKF) under file number 62527, owner Xenofon Martokarijo, Paramaribo, Suriname</strong>. We build digital
                 products and services for global audiences.
               </p>
               <p className="mt-2">

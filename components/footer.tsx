@@ -92,8 +92,8 @@ export function Footer() {
         <div className="border-t border-gray-200 mt-8 pt-8 flex flex-col md:flex-row items-center justify-between">
           <p className="text-gray-500 text-sm">© {new Date().getFullYear()} Nofonex. All rights reserved.</p>
           <div className="flex items-center gap-4 mt-4 md:mt-0">
-            <a href="mailto:info@nofonex.com" className="text-gray-500 hover:text-primary transition-colors">
-              info@nofonex.com
+            <a href="mailto:klantenservice@nofonex.com" className="text-gray-500 hover:text-primary transition-colors">
+              klantenservice@nofonex.com
             </a>
             <span className="text-gray-300">|</span>
             <a href="tel:+5978828756" className="text-gray-500 hover:text-primary transition-colors">

@@ -216,7 +216,7 @@ export default function TermsPage() {
             <div className="legal-contact">
               <h3>Contact Us</h3>
               <p>If you have any questions about these Terms, please contact us at:</p>
-              <p>Email: info@nofonex.com</p>
+              <p>Email: klantenservice@nofonex.com</p>
               <p>Phone: +597 8828756</p>
             </div>
           </div>

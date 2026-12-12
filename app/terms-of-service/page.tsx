@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 }
 
 export default function TermsOfServicePage() {
-  const termsDate = process.env.NEXT_PUBLIC_TERMS_DATE ?? "April 2026"
+  const termsDate = process.env.NEXT_PUBLIC_TERMS_DATE ?? "December 12, 2026"
   const paymentProvider =
     process.env.NEXT_PUBLIC_PAYMENT_PROVIDER_NAME ?? "our payment provider"
 
@@ -37,7 +37,7 @@ export default function TermsOfServicePage() {
               <h2>1. Parties and Scope</h2>
               <p>
                 These Terms of Service ("Terms") govern your use of the digital products and services offered
-                by Nofonex, operated by Xenofon Martokarijo, Paramaribo, Suriname ("Nofonex", "we", "us").
+                by Nofonex, operated by Nofonex PST, registered with the Chamber of Commerce and Industry of Suriname (KKF) under file number 62527, owner Xenofon Martokarijo, Paramaribo, Suriname ("Nofonex", "we", "us").
               </p>
               <p className="mt-3">
                 <strong>Products covered:</strong> SoFoWo, BeFoWo, TraByAge, SubByAge, Magaxines, and any other
@@ -76,8 +76,8 @@ export default function TermsOfServicePage() {
               <p>
                 Accurate registration information is required. You are responsible for securing your
                 credentials. Notify{" "}
-                <a href="mailto:support@nofonex.com" className="text-primary hover:underline">
-                  support@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>{" "}
                 immediately of any suspected unauthorized access.
               </p>
@@ -178,8 +178,8 @@ export default function TermsOfServicePage() {
               <p>
                 We aim for high availability but do not guarantee uninterrupted access. Where possible,
                 maintenance is scheduled with prior notice. For support, contact{" "}
-                <a href="mailto:support@nofonex.com" className="text-primary hover:underline">
-                  support@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>
                 . Response times depend on your subscription tier.
               </p>
@@ -213,8 +213,8 @@ export default function TermsOfServicePage() {
               </p>
               <p className="mt-3">
                 Please contact{" "}
-                <a href="mailto:support@nofonex.com" className="text-primary hover:underline">
-                  support@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>{" "}
                 first for informal resolution. If unresolved, disputes will be handled by the competent
                 court in Paramaribo, Suriname, unless applicable law requires otherwise.
@@ -233,11 +233,11 @@ export default function TermsOfServicePage() {
             {/* 12 */}
             <div className="legal-contact">
               <h3>12. Contact</h3>
-              <p>Nofonex — Xenofon Martokarijo · Paramaribo, Suriname</p>
+              <p>Nofonex PST, registered with the Chamber of Commerce and Industry of Suriname (KKF) under file number 62527, owner Xenofon Martokarijo, Paramaribo, Suriname</p>
               <p>
                 Email:{" "}
-                <a href="mailto:legal@nofonex.com" className="text-primary hover:underline">
-                  legal@nofonex.com
+                <a href="mailto:klantenservice@nofonex.com" className="text-primary hover:underline">
+                  klantenservice@nofonex.com
                 </a>
               </p>
             </div>
