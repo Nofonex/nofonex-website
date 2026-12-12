@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import Image from "next/image"
 import { BookOpen, ListMusic, Library, WifiOff, Mail, ShieldCheck } from "lucide-react"
 
 // Facts on this page follow projects/sofowo/website-marketing.md in Nofonex/nofonex-ecosystem.
@@ -96,6 +97,15 @@ export default function SoFoWoPage() {
       <section className="pt-20 pb-16 md:pt-28 md:pb-24 bg-gradient-to-br from-primary/5 via-white to-primary/5">
         <div className="container-custom">
           <div className="text-center max-w-3xl mx-auto">
+            <Image
+              src="/sofowo-logo.svg"
+              alt="SoFoWo logo"
+              width={96}
+              height={96}
+              unoptimized
+              priority
+              className="mx-auto mb-6"
+            />
             <div className="flex flex-wrap items-center justify-center gap-2 mb-4">
               <span className="badge badge-primary">SoFoWo</span>
               <span className="inline-flex items-center rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-800">
