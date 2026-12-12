@@ -13,7 +13,7 @@ const products = [
     icon: BookOpen,
     name: "SoFoWo",
     tagline: "Songbook For Worshippers",
-    desc: "Songbook and setlists for worship teams: ChordPro songs, transposing, setlists and line-ups, online and offline. Free during the beta.",
+    desc: "Songbook and setlists for worship teams: songs with chords in any key, setlists and line-ups, online and offline. Free during the beta.",
     href: "/sofowo",
     comingSoon: false,
     cta: "Explore SoFoWo",
