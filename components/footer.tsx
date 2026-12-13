@@ -71,7 +71,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/terms" className="footer-link">
+                <Link href="/terms-of-service" className="footer-link">
                   Terms of Service
                 </Link>
               </li>
